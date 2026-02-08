@@ -15,7 +15,7 @@
     "@chakra-ui/react": "^2.8.1",
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
-    "cookie": "^0.6.0",
+    "cookie": "^0.7.0",
     "copy-to-clipboard": "^3.3.3",
     "decode-uri-component": "^0.4.1",
     "fast-querystring": "^1.1.2",
@@ -23,7 +23,7 @@
     "fuse.js": "^6.6.2",
     "genson-js": "^0.0.8",
     "json-stable-stringify": "^1.0.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "openapi3-ts": "^4.1.2",
     "radix3": "^1.1.0",
     "react": "^18.2.0",
@@ -31,13 +31,13 @@
     "react-select": "^5.7.7",
     "react-virtualized-auto-sizer": "^1.0.20",
     "react-window": "^1.8.9",
-    "redoc": "^2.1.3",
-    "store2": "^2.14.2",
+    "redoc": "^2.4.0",
+    "store2": "^2.14.4",
     "truncate-middle": "^1.0.6",
-    "validator": "^13.11.0"
+    "validator": "^13.15.22"
   },
   "devDependencies": {
-    "@crxjs/vite-plugin": "^2.0.0-beta.19",
+    "@crxjs/vite-plugin": "^2.3.0",
     "@seriousme/openapi-schema-validator": "^2.1.2",
     "@types/chrome": "^0.0.246",
     "@types/cookie": "^0.5.4",
@@ -50,14 +50,14 @@
     "@types/truncate-middle": "^1.0.3",
     "@types/validator": "^13.11.9",
     "@typescript-eslint/eslint-plugin": "^6.8.0",
-    "@vitejs/plugin-react": "^4.1.0",
+    "@vitejs/plugin-react": "^4.7.0",
     "eslint": "^8.51.0",
     "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.3",
     "typescript": "^5.2.2",
-    "vite": "^4.4.11",
+    "vite": "^7.3.1",
     "vitest": "^0.34.6",
-    "web-ext": "^7.11.0"
+    "web-ext": "^9.2.0"
   }
 }
